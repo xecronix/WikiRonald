@@ -1,0 +1,14 @@
+# Obsidian + OS cruft
+.obsidian/
+.obsidian-*/ 
+.trash/
+.DS_Store
+Thumbs.db
+
+# Your private area
+Private/**
+
+# Build artifacts, binaries just in case
+*.exe
+*.err
+*.log
